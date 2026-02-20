@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Paleta SyPago: azul oscuro, azul medio, cyan, blanco, gris texto */
+@theme {
+  --color-sypago-dark: #0d47a1;
+  --color-sypago-medium: #1976d2;
+  --color-sypago-accent: #4fc3f7;
+  --color-sypago-text: #1f2937;
+}
+
+/* Base más legible en desktop; móvil sin forzar para aprovechar ancho */
+@media (min-width: 768px) {
+  html {
+    font-size: 18px;
+  }
+}

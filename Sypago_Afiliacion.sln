@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "back_end", "back_end", "{D2043AFF-54BF-C2E6-1270-7443933C929B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "cs", "cs", "{21D40E28-6D70-B786-0F8D-30197AB504B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SypagoAfiliacionCuentasAPI", "back_end\cs\SypagoAfiliacionCuentasAPI\SypagoAfiliacionCuentasAPI.csproj", "{F148CF94-B7DB-42F2-0687-B41218BC4422}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F148CF94-B7DB-42F2-0687-B41218BC4422}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F148CF94-B7DB-42F2-0687-B41218BC4422}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F148CF94-B7DB-42F2-0687-B41218BC4422}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F148CF94-B7DB-42F2-0687-B41218BC4422}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{21D40E28-6D70-B786-0F8D-30197AB504B6} = {D2043AFF-54BF-C2E6-1270-7443933C929B}
+		{F148CF94-B7DB-42F2-0687-B41218BC4422} = {21D40E28-6D70-B786-0F8D-30197AB504B6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED4EFC9D-7750-4339-B3D4-B214B50A8363}
+	EndGlobalSection
+EndGlobal
